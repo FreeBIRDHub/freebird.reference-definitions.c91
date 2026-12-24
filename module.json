@@ -1,0 +1,60 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/domain.csv",
+      "rows_written": 32,
+      "semantic_type": "domain",
+      "sha256": "4ca2d03ed3745c780aeff2160ebd1c11711d51363ed5c85d472d5e15ea416845",
+      "source_file": "artefacts/smcubes_artefacts/domain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/maintenance_agency.csv",
+      "rows_written": 1,
+      "semantic_type": "maintenance_agency",
+      "sha256": "6306442fffb7650d81e27aa16131003ad4477954f5554aba08fedd58a060cd28",
+      "source_file": "artefacts/smcubes_artefacts/maintenance_agency.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member.csv",
+      "rows_written": 372,
+      "semantic_type": "member",
+      "sha256": "6730e332af09740995aa256a8ce9e69935119d8ca0a2ea207cd56ed084df498a",
+      "source_file": "artefacts/smcubes_artefacts/member.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/variable.csv",
+      "rows_written": 215,
+      "semantic_type": "variable",
+      "sha256": "72b142b67b63e0fb3c2d5f3ff7b017aa25a764bb06c82869929d049bd76356f8",
+      "source_file": "artefacts/smcubes_artefacts/variable.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.non-reference-definitions.finrep",
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.non-reference-definitions.finrep": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.reference-definitions.c91",
+  "module_type": "reference_definitions",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
